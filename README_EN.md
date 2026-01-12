@@ -200,4 +200,22 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
+## 📦 Installation from PyPI
+
+This package can also be installed from PyPI (coming soon):
+
+```bash
+pip install markdown-to-excel
+```
+
+After installation, you can use it with:
+
+```bash
+markdown-to-excel input.md -o output.xlsx
+```
+
+For details, see [`docs/PYPI_PUBLISH_GUIDE.md`](docs/PYPI_PUBLISH_GUIDE.md).
+
+---
+
 **Language:** [日本語 (Japanese)](README.md) | [English](README_EN.md)
