@@ -346,5 +346,25 @@ Markdown → Parser → Semantic Resolver → Table Normalizer
 
 **言語:** [日本語 (Japanese)](README.md) | [English](README_EN.md)
 
+---
+
+## 📦 PyPIからのインストール
+
+このパッケージはPyPIからもインストールできます（準備中）：
+
+```bash
+pip install markdown-to-excel
+```
+
+インストール後、以下のコマンドで使用できます：
+
+```bash
+markdown-to-excel input.md -o output.xlsx
+```
+
+詳細は [`docs/PYPI_PUBLISH_GUIDE.md`](docs/PYPI_PUBLISH_GUIDE.md) を参照してください。
+
+---
+
 **バージョン**: 1.0.0  
 **最終更新**: 2025-01-15
