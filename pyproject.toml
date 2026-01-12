@@ -7,19 +7,52 @@ name = "markdown-to-excel"
 version = "1.0.0"
 description = "Markdown to Excel converter with semantic structure preservation"
 authors = [
-    {name = "AK1RA", email = "ak1ra@example.com"}
+    {name = "AK1RA", email = "ak1xra@users.noreply.github.com"}
 ]
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.8"
+keywords = [
+    "markdown",
+    "excel",
+    "xlsx",
+    "converter",
+    "parser",
+    "data-conversion",
+    "table",
+    "spreadsheet",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Office Suites",
+    "Topic :: Text Processing :: Markup :: Markdown",
+    "Topic :: Utilities",
+]
 dependencies = [
-    "markdown>=3.5.0",
     "markdown-it-py>=3.0.0",
     "pandas>=2.1.0",
     "openpyxl>=3.1.0",
     "lxml>=4.9.0",
     "pydantic>=2.5.0",
 ]
+
+[project.scripts]
+markdown-to-excel = "src.main:main"
+
+[project.urls]
+Homepage = "https://github.com/ak1xra/Markdown-to-Excel"
+Repository = "https://github.com/ak1xra/Markdown-to-Excel.git"
+"Bug Tracker" = "https://github.com/ak1xra/Markdown-to-Excel/issues"
+Documentation = "https://github.com/ak1xra/Markdown-to-Excel#readme"
 
 [project.optional-dependencies]
 dev = [
