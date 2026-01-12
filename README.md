@@ -255,6 +255,50 @@ pytest tests/
 
 ---
 
+## 📚 実用例
+
+### データ分析用途
+
+調査結果や研究データをMarkdownからExcelに変換し、統計分析やグラフ作成に活用します。
+
+**サンプルファイル**: `fixtures/example_data_analysis.md`
+
+```bash
+python src/main.py fixtures/example_data_analysis.md -o output/data_analysis.xlsx --style standard
+```
+
+詳細は [`docs/examples/example1_data_analysis.md`](docs/examples/example1_data_analysis.md) を参照してください。
+
+---
+
+### チームレポート用途
+
+プロジェクト進捗レポートやステータス更新をMarkdownからExcelに変換し、チームメンバーや経営層と共有します。
+
+**サンプルファイル**: `fixtures/example_team_report.md`
+
+```bash
+python src/main.py fixtures/example_team_report.md -o output/team_report.xlsx --style table_heavy
+```
+
+詳細は [`docs/examples/example2_team_report.md`](docs/examples/example2_team_report.md) を参照してください。
+
+---
+
+### CI/CD自動化用途
+
+CI/CDパイプラインでビルドレポートやテスト結果をMarkdownからExcelに自動変換し、リリースノートに添付したり、メールで送信します。
+
+**サンプルファイル**: `fixtures/example_ci_automation.md`
+
+```bash
+python src/main.py fixtures/example_ci_automation.md -o output/ci_report.xlsx --style spec --locale en-US
+```
+
+詳細は [`docs/examples/example3_ci_automation.md`](docs/examples/example3_ci_automation.md) を参照してください。
+
+---
+
 ## 📚 技術情報
 
 ### システム要件
@@ -282,13 +326,13 @@ Markdown → Parser → Semantic Resolver → Table Normalizer
 
 ## 📄 ライセンス
 
-MIT License
+このプロジェクトはMITライセンスの下で公開されています。詳細は [LICENSE](LICENSE) ファイルを参照してください。
 
 ---
 
 ## 🤝 貢献
 
-プルリクエストやイシューの報告を歓迎します。
+バグ報告や機能改善のプルリクエストを歓迎します。詳細は `CONTRIBUTING.md` を参照してください（現在作成中）。
 
 ---
 
@@ -297,6 +341,8 @@ MIT License
 問題が発生した場合は、GitHubのIssuesで報告してください。
 
 ---
+
+**言語:** [日本語 (Japanese)](README.md) | [English](README_EN.md)
 
 **バージョン**: 1.0.0  
 **最終更新**: 2025-01-15
