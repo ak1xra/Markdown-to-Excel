@@ -80,7 +80,7 @@ target-version = "py38"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["src*"]
+namespaces = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
